@@ -5,21 +5,21 @@
 class Gclean < Formula
   desc "Interactive multi-repo git cleaner — reset clean repos to their default branch"
   homepage "https://github.com/yanptrv/gclean"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yanptrv/gclean/releases/download/v0.1.0/gclean_0.1.0_darwin_amd64.tar.gz"
-      sha256 "5e479807fbafc65befc5bc8044726b9d9343f78f0ab1cefc8f92bd7c4e723465"
+      url "https://github.com/yanptrv/gclean/releases/download/v0.2.0/gclean_0.2.0_darwin_amd64.tar.gz"
+      sha256 "f032bc59dca09e0469ecf83125c3e34497b542bed697616e083b2b0299f09cc8"
 
       define_method(:install) do
         bin.install "gclean"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yanptrv/gclean/releases/download/v0.1.0/gclean_0.1.0_darwin_arm64.tar.gz"
-      sha256 "834e7d157894be8517eec295d2967e4ad47c24fee4b8035a610e22aa1af1ce44"
+      url "https://github.com/yanptrv/gclean/releases/download/v0.2.0/gclean_0.2.0_darwin_arm64.tar.gz"
+      sha256 "7a11ff97748adca8037927465116137a53d93aae1f82d97e6b3374f20edd64fa"
 
       define_method(:install) do
         bin.install "gclean"
@@ -29,15 +29,15 @@ class Gclean < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yanptrv/gclean/releases/download/v0.1.0/gclean_0.1.0_linux_amd64.tar.gz"
-      sha256 "8295318a8216dbbc199855609a1270be469b924f64c70ebdfba3167f12e7e3ad"
+      url "https://github.com/yanptrv/gclean/releases/download/v0.2.0/gclean_0.2.0_linux_amd64.tar.gz"
+      sha256 "dd56002f2742299812bb60b453524c370ebcd4b2557fa4940e71bc5359e68282"
       define_method(:install) do
         bin.install "gclean"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yanptrv/gclean/releases/download/v0.1.0/gclean_0.1.0_linux_arm64.tar.gz"
-      sha256 "de19a250e0dde2229afdeb1dad0e5eb3a64eaeb264f9e43f2e332c9132a26067"
+      url "https://github.com/yanptrv/gclean/releases/download/v0.2.0/gclean_0.2.0_linux_arm64.tar.gz"
+      sha256 "3074d66dd2b1c9331ab4f8617f29c5414f3ef794578a35a144638c489a14b29c"
       define_method(:install) do
         bin.install "gclean"
       end
